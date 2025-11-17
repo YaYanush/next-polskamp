@@ -1,0 +1,350 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+/* not responsive */
+
+.main {
+ background-color: rgb(21 21 21 / 95%);
+}
+
+.slider-wrapper{
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.my-swiper {
+  width: 100%;
+  height: auto;
+}
+
+.my-swiper .custom-slide {
+  width: 100% !important; /* override auto width */
+  height: auto;
+}
+.my-swiper .slider-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.2rem;
+}
+
+.head {
+  /* border: 2px solid white; */
+  font-family: "DM Sans", sans-serif;
+  line-height: 1;
+  position: relative;
+  display: block;
+  text-align: center;
+  font-size: 32px;
+  padding: 20px;
+  margin-top: 20px;
+  z-index: 1;
+}
+.head h1 {
+  margin: 0;
+  z-index: 2;
+}
+.head :nth-child(1) {
+  background: linear-gradient(
+    to right,
+    #ffffff,
+    #ded4d4,
+    rgb(56, 56, 56)
+  ); /* Example: white to gray */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.head :nth-child(2) {
+  background: rgba(237, 196, 44, 1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  z-index: 2;
+}
+
+.circle1 {
+  /* border: 2px solid; */
+  width: 200px;
+  height: 400px;
+  position: absolute;
+  top: 20%;
+  right: 0px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(248, 165, 11, 0.6) 0%,
+    rgba(248, 165, 11, 0.2) 70%,
+    transparent 100%
+  );
+  filter: blur(60px);
+  z-index: 0;
+}
+
+.flexbox {
+  font-family: "DM Sans", sans-serif;
+  display: flex;
+  margin: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  position: relative;
+  padding-bottom: 20px;
+}
+.left {
+  flex-basis: 33%;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  z-index: 1;
+}
+.left .box {
+  width: max-content;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255, 255, 255, 0.253),
+    black
+  );
+}
+.left .box h1 {
+  font-size: 30px;
+  color: rgba(255, 255, 255, 0.781);
+}
+.flexbox p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.603);
+}
+.left .b2 {
+  background: linear-gradient(
+    to top left,
+    rgba(255, 255, 255, 0.253),
+    black,
+    rgba(237, 196, 44, 0.2)
+  );
+}
+.mid {
+  flex-basis: 33%;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.mid img {
+  width: 500px;
+  border-radius: 8px;
+}
+.right {
+  flex-basis: 33%;
+  flex-grow: 1;
+  margin-left:10px;
+}
+.right p {
+  width: 60%;
+  text-wrap: wrap;
+  
+}
+.circle2 {
+  /* border: 2px solid; */
+  width: 200px;
+  height: 400px;
+  position: absolute;
+  top: 40%;
+  left: 0px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(248, 165, 11, 0.6) 0%,
+    rgba(248, 165, 11, 0.2) 70%,
+    transparent 100%
+  );
+  filter: blur(60px);
+  z-index: auto;
+}
+.icon_wrapper{
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  gap:30px;
+}
+.labeles{
+  width: 13%; 
+  object-fit: contain; 
+}
+@media (max-width: 1060px) {
+  .logo {
+    font-family: "DM Sans", sans-serif;
+    color: rgba(255, 255, 255, 0.658);
+    font-weight: bold;
+    font-size: 25px;
+  }
+  .head {
+    font-size: 26px;
+  }
+  .left .box h1 {
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.781);
+  }
+  .flexbox p {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.603);
+  }
+ 
+  .mid img {
+    width: 400px;
+  }
+  .right p {
+    width: 80%;
+    text-wrap: wrap;
+  }
+  .main {
+    margin-top: 50px;
+ 
+}
+}
+@media (max-width: 768px) {
+  .logo {
+    font-family: "DM Sans", sans-serif;
+    color: rgba(255, 255, 255, 0.658);
+    font-weight: bold;
+    font-size: 20px;
+  }
+  .head {
+    font-size: 26px;
+  }
+  .left .box h1 {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.781);
+  }
+  .flexbox p {
+    font-size: 8px;
+    color: rgba(255, 255, 255, 0.603);
+  }
+
+  .mid img {
+    width: 300px;
+  }
+  .right p {
+    width: 100%;
+    text-wrap: wrap;
+  }
+  .head .circle1 {
+    /* border: 2px solid; */
+    width: 200px;
+    height: 200px;
+  }
+  .circle2 {
+    /* border: 2px solid; */
+    width: 200px;
+    height: 200px;
+  }
+}
+@media (max-width: 580px) {
+ 
+  .logo {
+    font-family: "DM Sans", sans-serif;
+    color: rgba(255, 255, 255, 0.658);
+    font-weight: bold;
+    font-size: 15px;
+  }
+  .head {
+    font-size: 20px;
+  }
+  .left {
+    flex-direction: row;
+    gap: 10px;
+  }
+  .left .box {
+    line-height: 1;
+    width: 130px;
+  }
+  .left .box h1 {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.781);
+  }
+  .flexbox {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+  .flexbox p {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.603);
+  }
+  .right p {
+    font-size: 1rem;
+  }
+ 
+  .mid img {
+    width: 300px;
+  }
+  .right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .right p {
+    width: 70%;
+    text-align: center;
+    text-wrap: wrap;
+  }
+  .circle1 {
+    /* border: 2px solid; */
+    width: 150px;
+    height: 300px;
+  }
+  .circle2 {
+    /* border: 2px solid; */
+    width: 150px;
+    height: 300px;
+  }
+  nav .links,
+  .bt {
+    display: none;
+  }
+  .menu-toggle {
+    display: inline-block;
+    color: rgba(248, 165, 11, 0.6);
+  }
+  
+  .main{
+    margin-top: 60px;
+  }
+  .icon_wrapper{
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+  }
+  .labeles{
+    width: 30%; 
+    object-fit: contain; 
+  }
+}
+
+@media (max-width: 768px) {
+  .my-swiper .custom-slide {
+    width: 100%;
+   
+  }
+  .my-swiper .slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}

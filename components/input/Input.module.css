@@ -1,0 +1,87 @@
+.inputContainerFormOrder {
+  max-width: 600px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.inputSkeletApp {
+  display: flex;
+  flex-direction: column;
+}
+
+.nameInputSkelet {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.inputSkelet {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  resize: none;
+}
+
+.inputSkelet:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.4);
+  outline: none;
+  background-color: #f9f9f9;
+}
+
+textarea.inputSkelet {
+  min-height: 100px;
+}
+
+.buttonInputs {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.buttinUnputsMain {
+  padding: 10px 20px;
+  background-color: #0e101c;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.buttinUnputsMain:hover {
+  background-color: #1c1f35;
+  transform: translateY(-1px);
+}
+
+.buttinUnputsMain:active {
+  transform: scale(0.98);
+}
+
+@media screen and (max-width: 600px) {
+  .inputContainerFormOrder {
+    padding: 20px;
+  }
+
+  .nameInputSkelet {
+    font-size: 16px;
+  }
+
+  .inputSkelet {
+    font-size: 15px;
+  }
+
+  .buttinUnputsMain {
+    width: 100%;
+  }
+}

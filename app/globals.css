@@ -1,0 +1,71 @@
+body {
+  margin: 0 auto;
+  height: 100%;
+  background-color: rgb(6 6 9 / 95%);
+  background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 100 Q100 70 200 100 T400 100' stroke='%23edc42c' stroke-width='1' fill='none' opacity='0.1'/%3E%3Cpath d='M0 300 Q100 330 200 300 T400 300' stroke='%23edc42c' stroke-width='1' fill='none' opacity='0.1'/%3E%3Cpath d='M0 200 Q80 180 160 200 T400 200' stroke='%23deb887' stroke-width='1' fill='none' opacity='0.15'/%3E%3Cpath d='M0 50 Q60 30 120 50 T400 50' stroke='%23a67c52' stroke-width='1' fill='none' opacity='0.1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 400px 400px;
+  flex-direction: column;
+  align-items: center;
+  font-family: var(--font-abeezee), sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a {
+  text-decoration: none;
+}
+
+/* Чтобы модалки и подменю были поверх */
+:root {
+  --z-navbar: 9999;
+}
+
+/* Поддержка Swiper */
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button {
+  font-size: 12px;
+  border-radius: 18px;
+  text-wrap: wrap;
+  padding: 5px 10px;
+  background-color: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.466);
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.2rem;
+}
+:root {
+    --swiper-theme-color: #babdc0 !important;
+}
+
+
+@media (max-width: 1060px) {
+
+  button {
+    font-size: 10px;
+  }
+  
+}
+@media (max-width: 768px) {
+  button {
+    font-size: 8px;
+  }
+  nav {
+    font-size: 8px;
+    justify-content: space-between;
+  }
+
+}

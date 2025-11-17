@@ -1,0 +1,118 @@
+/* MAIN CONTAINER */
+.slider-wrapper {
+  position: relative;
+  width: 450px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgb(127 123 123) 0%, rgb(37 32 32) 100%);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  z-index: 1000;
+}
+
+/* SWIPER CONTAINER */
+.slider-container {
+  width: 100%;
+  height: 440px;
+}
+
+/* IMAGE BOX */
+.slide-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide-image {
+  display: block;
+  margin: 0 auto;
+  width: 90%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* CUSTOM ARROWS */
+.arrow-left,
+.arrow-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  width: 70px;
+  height: 80px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.25s ease;
+}
+
+.arrow-left {
+  left: -25px;
+}
+
+.arrow-right {
+  right: -25px;
+}
+
+
+.arrow-left svg,
+.arrow-right svg {
+  width: 30px;
+  height: 30px;
+  stroke: #fff;
+}
+
+/* PAGINATION */
+.swiper-pagination-bullet-active {
+  background: #ffffff !important;
+}
+
+/* WRAPPER FIX */
+.swiper-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+/* ───────────────────────────────────────────── */
+/* MOBILE STYLES */
+/* ───────────────────────────────────────────── */
+
+@media screen and (min-width: 374px) and (max-width: 500px) {
+  .slider-wrapper {
+    width: 350px;
+    background: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  }
+
+  .slider-container {
+    height: 350px;
+  }
+
+  .slide-image {
+    width: 100%;
+    height: 100%;
+  }
+
+  .arrow-left,
+  .arrow-right {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+  }
+
+  .arrow-left {
+    left: -10px;
+  }
+
+  .arrow-right {
+    right: -10px;
+  }
+
+  .arrow-left svg,
+  .arrow-right svg {
+    width: 20px;
+    height: 20px;
+  }
+}

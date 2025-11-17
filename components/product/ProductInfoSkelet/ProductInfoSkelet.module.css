@@ -1,0 +1,247 @@
+.productInfoSkeletApp {
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.productInfoSkeletContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  border-radius: 30px;
+  box-shadow: 2px 2px 5px rgba(255, 252, 252, 0.2);
+}
+
+.productInfoSkeletLeft {
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px 0 0 30px;
+}
+
+.productInfoSkeletLeftImg {
+  width: 381px;
+  height: 292px;
+  border-radius: 30px;
+}
+
+.productInfoSkeletRight {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: rgb(65, 64, 64);
+  border-radius: 0 30px 30px 0;
+}
+
+.productInfoSkeletTitle {
+  font-family: abeezee;
+  font-weight: 700;
+  font-size: 36px;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 0;
+  margin-left: 40px;
+}
+.lineProductInfo {
+  width: 21%;
+  border-bottom: 2px solid rgba(237, 196, 44, 1);
+  margin-left: 40px;
+}
+
+.productInfoSkeletBlockInfo {
+  width: 320px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 40px;
+}
+
+.backgrIcon {
+  width: 43px;
+  height: 35px;
+  border-radius: 50%;
+  background: rgba(54, 53, 59, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconinfoproduct {
+  width: 24px;
+  height: 29px;
+}
+.nameIcon,
+.parametrs {
+  font-family: ABeeZee;
+  font-weight: 400;
+  font-size: 18px;
+  color: rgba(254, 249, 243, 1);
+}
+
+.productInfoSkeletRightImgs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.productInfoSkeletRightImgsBorder {
+  width: 194px;
+  height: 184px;
+}
+
+.productIngoBorder {
+  width: 100%;
+  height: 100%;
+}
+
+.lineproductInfoBorder {
+  border: 1px solid rgba(255, 255, 255, 1);
+}
+
+.title_product{
+  font-family: abeezee;
+  font-weight: 700;
+  font-size: 22px;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 15px;
+  }
+
+
+ /*Specification section*/
+
+ .slider_and_specs {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.specs_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 400px;
+  background-color: #1d1e26;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 2px 2px 10px rgba(255, 255, 255, 0.05);
+}
+
+
+.spec_title {
+  font-family: "abeezee", sans-serif;
+  color: #edc42c;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.spec_text {
+  font-family: ABeeZee, sans-serif;
+  color: #fef9f3;
+  font-size: 16px;
+  line-height: 1.2;
+  white-space: pre-line;
+  margin: 0;
+}
+
+ /*Specification section*/
+@media screen and (min-width: 379px) and (max-width: 500px) {
+  
+  .title_product{
+  font-family: abeezee;
+  font-weight: 700;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 1);
+  margin-bottom: 5px;
+  }
+
+  .slider_container{
+  padding: 5px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  }
+
+  .productInfoSkeletApp {
+    width: 100%;
+    height: 100%;
+  }
+  .productInfoSkeletContainer {
+    flex-direction: column;
+  }
+  .productInfoSkeletLeft,
+  .productInfoSkeletRight {
+    width: 100%;
+    height: 50%;
+  }
+  .productInfoSkeletLeft {
+    border-radius: 30px 30px 0px 0px;
+  }
+  .productInfoSkeletRight {
+    border-radius: 0px 0px 30px 30px;
+    height: 100%;
+
+  }
+  .productInfoSkeletLeftImg {
+    width: 180px;
+    height: 180px
+  }
+  .productInfoSkeletRightImgsBorder {
+    width: 150px;
+    height: 134px;
+  }
+  .productInfoSkeletTitle {
+    font-size: 1.4rem;
+  }
+
+  .parametrs{
+    font-size: 0.8rem;
+  }
+  .nameIcon{
+    font-size: 0.8rem;
+  }
+  .productInfoSkeletBlockInfo{
+    gap:3px
+  }
+  .backgrIcon{
+    width: 27px;
+    height: 30px;
+  }
+  .productInfoSkeletBlockInfo {
+    margin-left:5px;
+  }
+  .iconinfoproduct{
+    width: 19px;
+    height: 19px;
+  }
+
+
+  .slider_and_specs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .specs_container {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .spec_title {
+    font-size: 16px;
+  }
+
+  .spec_text {
+    font-size: 14px;
+  }
+}
